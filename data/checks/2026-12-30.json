@@ -435,259 +435,404 @@
           "statusCode": 200
         }
       }
+    },
+    {
+      "timestamp": "2026-12-30T21:09:51.309Z",
+      "results": {
+        "api-health": {
+          "status": "down",
+          "responseTime": 87,
+          "statusCode": 0
+        },
+        "api-liveness": {
+          "status": "down",
+          "responseTime": 31,
+          "statusCode": 0
+        },
+        "cache-system": {
+          "status": "down",
+          "responseTime": 57,
+          "statusCode": 0
+        },
+        "resolve": {
+          "status": "down",
+          "responseTime": 79,
+          "statusCode": 0
+        },
+        "precipitation": {
+          "status": "down",
+          "responseTime": 112,
+          "statusCode": 0
+        },
+        "historical": {
+          "status": "down",
+          "responseTime": 137,
+          "statusCode": 0
+        },
+        "minutecast": {
+          "status": "down",
+          "responseTime": 138,
+          "statusCode": 0
+        },
+        "smart-alerts": {
+          "status": "down",
+          "responseTime": 147,
+          "statusCode": 0
+        },
+        "radar": {
+          "status": "down",
+          "responseTime": 148,
+          "statusCode": 0
+        },
+        "aqi": {
+          "status": "down",
+          "responseTime": 165,
+          "statusCode": 0
+        },
+        "severe": {
+          "status": "down",
+          "responseTime": 166,
+          "statusCode": 0
+        },
+        "earthquakes": {
+          "status": "down",
+          "responseTime": 174,
+          "statusCode": 0
+        },
+        "safety": {
+          "status": "down",
+          "responseTime": 175,
+          "statusCode": 0
+        },
+        "wildfires": {
+          "status": "down",
+          "responseTime": 184,
+          "statusCode": 0
+        },
+        "storms": {
+          "status": "down",
+          "responseTime": 183,
+          "statusCode": 0
+        },
+        "aurora": {
+          "status": "down",
+          "responseTime": 210,
+          "statusCode": 0
+        },
+        "marine": {
+          "status": "down",
+          "responseTime": 211,
+          "statusCode": 0
+        },
+        "space-weather": {
+          "status": "down",
+          "responseTime": 235,
+          "statusCode": 0
+        },
+        "iss": {
+          "status": "down",
+          "responseTime": 236,
+          "statusCode": 0
+        },
+        "website": {
+          "status": "down",
+          "responseTime": 258,
+          "statusCode": 0
+        },
+        "pollen": {
+          "status": "down",
+          "responseTime": 261,
+          "statusCode": 0
+        },
+        "apod": {
+          "status": "down",
+          "responseTime": 262,
+          "statusCode": 0
+        },
+        "aviation": {
+          "status": "down",
+          "responseTime": 277,
+          "statusCode": 0
+        },
+        "gardening": {
+          "status": "down",
+          "responseTime": 278,
+          "statusCode": 0
+        },
+        "open-meteo": {
+          "status": "up",
+          "responseTime": 411,
+          "statusCode": 200
+        },
+        "noaa": {
+          "status": "up",
+          "responseTime": 481,
+          "statusCode": 200
+        },
+        "nasa": {
+          "status": "up",
+          "responseTime": 514,
+          "statusCode": 200
+        },
+        "usgs": {
+          "status": "up",
+          "responseTime": 694,
+          "statusCode": 200
+        }
+      }
     }
   ],
   "summary": {
     "api-health": {
-      "totalChecks": 3,
+      "totalChecks": 4,
       "upChecks": 0,
       "degradedChecks": 0,
-      "downChecks": 3,
+      "downChecks": 4,
       "uptimePercent": 0,
-      "avgResponseTime": 76,
-      "p95ResponseTime": 84
+      "avgResponseTime": 79,
+      "p95ResponseTime": 87
     },
     "api-liveness": {
-      "totalChecks": 3,
+      "totalChecks": 4,
       "upChecks": 0,
       "degradedChecks": 0,
-      "downChecks": 3,
+      "downChecks": 4,
       "uptimePercent": 0,
-      "avgResponseTime": 28,
+      "avgResponseTime": 29,
       "p95ResponseTime": 33
     },
     "cache-system": {
-      "totalChecks": 3,
+      "totalChecks": 4,
       "upChecks": 0,
       "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 28,
-      "p95ResponseTime": 33
-    },
-    "resolve": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 28,
-      "p95ResponseTime": 33
-    },
-    "precipitation": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 34,
-      "p95ResponseTime": 40
-    },
-    "minutecast": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
+      "downChecks": 4,
       "uptimePercent": 0,
       "avgResponseTime": 35,
-      "p95ResponseTime": 41
+      "p95ResponseTime": 57
     },
-    "historical": {
-      "totalChecks": 3,
+    "resolve": {
+      "totalChecks": 4,
       "upChecks": 0,
       "degradedChecks": 0,
-      "downChecks": 3,
+      "downChecks": 4,
       "uptimePercent": 0,
       "avgResponseTime": 41,
-      "p95ResponseTime": 48
+      "p95ResponseTime": 79
     },
-    "radar": {
-      "totalChecks": 3,
+    "precipitation": {
+      "totalChecks": 4,
       "upChecks": 0,
       "degradedChecks": 0,
-      "downChecks": 3,
+      "downChecks": 4,
       "uptimePercent": 0,
-      "avgResponseTime": 42,
-      "p95ResponseTime": 49
+      "avgResponseTime": 53,
+      "p95ResponseTime": 112
     },
-    "website": {
-      "totalChecks": 3,
+    "minutecast": {
+      "totalChecks": 4,
       "upChecks": 0,
       "degradedChecks": 0,
-      "downChecks": 3,
+      "downChecks": 4,
       "uptimePercent": 0,
-      "avgResponseTime": 124,
-      "p95ResponseTime": 164
-    },
-    "smart-alerts": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 55,
-      "p95ResponseTime": 84
-    },
-    "severe": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 57,
-      "p95ResponseTime": 85
-    },
-    "safety": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 60,
-      "p95ResponseTime": 83
-    },
-    "aqi": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 59,
-      "p95ResponseTime": 84
-    },
-    "earthquakes": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 64,
-      "p95ResponseTime": 92
-    },
-    "wildfires": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 65,
-      "p95ResponseTime": 91
-    },
-    "marine": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 71,
-      "p95ResponseTime": 98
-    },
-    "storms": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 69,
-      "p95ResponseTime": 98
-    },
-    "space-weather": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 84,
-      "p95ResponseTime": 125
-    },
-    "aurora": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 83,
-      "p95ResponseTime": 127
-    },
-    "iss": {
-      "totalChecks": 3,
-      "upChecks": 0,
-      "degradedChecks": 0,
-      "downChecks": 3,
-      "uptimePercent": 0,
-      "avgResponseTime": 90,
+      "avgResponseTime": 61,
       "p95ResponseTime": 138
     },
-    "apod": {
-      "totalChecks": 3,
+    "historical": {
+      "totalChecks": 4,
       "upChecks": 0,
       "degradedChecks": 0,
-      "downChecks": 3,
+      "downChecks": 4,
       "uptimePercent": 0,
-      "avgResponseTime": 91,
+      "avgResponseTime": 65,
       "p95ResponseTime": 137
     },
-    "pollen": {
-      "totalChecks": 3,
+    "radar": {
+      "totalChecks": 4,
       "upChecks": 0,
       "degradedChecks": 0,
-      "downChecks": 3,
+      "downChecks": 4,
       "uptimePercent": 0,
-      "avgResponseTime": 96,
-      "p95ResponseTime": 153
+      "avgResponseTime": 69,
+      "p95ResponseTime": 148
+    },
+    "website": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 158,
+      "p95ResponseTime": 258
+    },
+    "smart-alerts": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 78,
+      "p95ResponseTime": 147
+    },
+    "severe": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 85,
+      "p95ResponseTime": 166
+    },
+    "safety": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 89,
+      "p95ResponseTime": 175
+    },
+    "aqi": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 85,
+      "p95ResponseTime": 165
+    },
+    "earthquakes": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 92,
+      "p95ResponseTime": 174
+    },
+    "wildfires": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 95,
+      "p95ResponseTime": 184
+    },
+    "marine": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 106,
+      "p95ResponseTime": 211
+    },
+    "storms": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 98,
+      "p95ResponseTime": 183
+    },
+    "space-weather": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 122,
+      "p95ResponseTime": 235
+    },
+    "aurora": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 115,
+      "p95ResponseTime": 210
+    },
+    "iss": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 127,
+      "p95ResponseTime": 236
+    },
+    "apod": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 134,
+      "p95ResponseTime": 262
+    },
+    "pollen": {
+      "totalChecks": 4,
+      "upChecks": 0,
+      "degradedChecks": 0,
+      "downChecks": 4,
+      "uptimePercent": 0,
+      "avgResponseTime": 137,
+      "p95ResponseTime": 261
     },
     "gardening": {
-      "totalChecks": 3,
+      "totalChecks": 4,
       "upChecks": 0,
       "degradedChecks": 0,
-      "downChecks": 3,
+      "downChecks": 4,
       "uptimePercent": 0,
-      "avgResponseTime": 99,
-      "p95ResponseTime": 153
+      "avgResponseTime": 144,
+      "p95ResponseTime": 278
     },
     "aviation": {
-      "totalChecks": 3,
+      "totalChecks": 4,
       "upChecks": 0,
       "degradedChecks": 0,
-      "downChecks": 3,
+      "downChecks": 4,
       "uptimePercent": 0,
-      "avgResponseTime": 103,
-      "p95ResponseTime": 163
-    },
-    "open-meteo": {
-      "totalChecks": 3,
-      "upChecks": 3,
-      "degradedChecks": 0,
-      "downChecks": 0,
-      "uptimePercent": 100,
-      "avgResponseTime": 205,
+      "avgResponseTime": 147,
       "p95ResponseTime": 277
     },
-    "noaa": {
-      "totalChecks": 3,
-      "upChecks": 3,
+    "open-meteo": {
+      "totalChecks": 4,
+      "upChecks": 4,
       "degradedChecks": 0,
       "downChecks": 0,
       "uptimePercent": 100,
-      "avgResponseTime": 342,
+      "avgResponseTime": 257,
       "p95ResponseTime": 411
     },
-    "nasa": {
-      "totalChecks": 3,
-      "upChecks": 3,
+    "noaa": {
+      "totalChecks": 4,
+      "upChecks": 4,
       "degradedChecks": 0,
       "downChecks": 0,
       "uptimePercent": 100,
-      "avgResponseTime": 366,
+      "avgResponseTime": 377,
+      "p95ResponseTime": 481
+    },
+    "nasa": {
+      "totalChecks": 4,
+      "upChecks": 4,
+      "degradedChecks": 0,
+      "downChecks": 0,
+      "uptimePercent": 100,
+      "avgResponseTime": 403,
       "p95ResponseTime": 533
     },
     "usgs": {
-      "totalChecks": 3,
-      "upChecks": 3,
+      "totalChecks": 4,
+      "upChecks": 4,
       "degradedChecks": 0,
       "downChecks": 0,
       "uptimePercent": 100,
-      "avgResponseTime": 601,
+      "avgResponseTime": 624,
       "p95ResponseTime": 838
     }
   }
